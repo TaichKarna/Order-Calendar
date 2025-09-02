@@ -78,6 +78,7 @@ This project demonstrates a modular, real-world implementation of scheduling wit
 
 ## 📂 Project Structure
 
+```
 src/
 ├── components/
 │ ├── Calendar.tsx # Monthly/Weekly calendar grid
@@ -97,6 +98,7 @@ src/
 │ └── order.ts # Order types & enums
 │
 └── App.tsx # Main app entry
+```
 
 ---
 
@@ -106,7 +108,7 @@ src/
 # Clone the repo
 git clone https://github.com/taichkarna/order-calendar.git
 
-cd production-calendar
+cd order-calendar
 
 # Install dependencies
 npm install
@@ -123,7 +125,7 @@ App will be available at **[http://localhost:5173/](http://localhost:5173/)** (V
 
 ### Calendar View
 
-![Calendar View](./public/screenshots/calendar-view.png)
+![Calendar View](./demo/image.png)
 
 ---
 
