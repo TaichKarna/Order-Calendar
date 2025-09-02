@@ -76,32 +76,6 @@ This project demonstrates a modular, real-world implementation of scheduling wit
 
 ---
 
-## 📂 Project Structure
-
-```
-src/
-├── components/
-│ ├── Calendar.tsx # Monthly/Weekly calendar grid
-│ ├── OrderCard.tsx # Reusable order tag component
-│ ├── StatusBadge.tsx # Status display with color coding
-│ ├── OrderForm.tsx # Create/Update order modal
-│ └── Sidebar.tsx # Order list panel
-│
-├── store/
-│ └── ordersStore.ts # Zustand store for global state
-│
-├── utils/
-│ ├── date.ts # Date formatting & helpers
-│ └── uuid.ts # UUID8 generator
-│
-├── types/
-│ └── order.ts # Order types & enums
-│
-└── App.tsx # Main app entry
-```
-
----
-
 ## 📦 Installation & Setup
 
 ```bash
